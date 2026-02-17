@@ -1,0 +1,397 @@
+{
+    "key": "group_home_page",
+    "title": "Home Page Content",
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "modified": 1770223800,
+    "local_file": "\/Users\/danielferry\/sites\/Wordpress Sites\/Local Sites\/lancaster-pa-executor-services\/app\/public\/wp-content\/themes\/lancasterpaexecutorservices\/acf-json\/group_home_page.json",
+    "fields": {
+        "field_home_hero_tab": {
+            "key": "field_home_hero_tab",
+            "name": "",
+            "type": "tab",
+            "label": "Hero & Compassionate Support"
+        },
+        "field_hero_image": {
+            "key": "field_hero_image",
+            "name": "hero_image",
+            "type": "image",
+            "label": "Hero Image",
+            "instructions": "Large image at the top of the homepage. Recommended: 1920×800px.",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        "field_support_title": {
+            "key": "field_support_title",
+            "name": "support_title",
+            "type": "text",
+            "label": "Heading (e.g. Compassionate Support)",
+            "default_value": "Compassionate Support"
+        },
+        "field_support_text": {
+            "key": "field_support_text",
+            "name": "support_text",
+            "type": "wysiwyg",
+            "label": "Paragraph text under the heading",
+            "instructions": "The paragraph that appears under the \"Compassionate Support\" heading. You can use bold, spacing, etc.",
+            "default_value": "We are here to guide you through every step of the estate process with clarity, kindness, and steady support.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_support_button_text": {
+            "key": "field_support_button_text",
+            "name": "support_button_text",
+            "type": "text",
+            "label": "Button text",
+            "default_value": "Learn More",
+            "wrapper": {
+                "width": "50"
+            }
+        },
+        "field_support_button_link": {
+            "key": "field_support_button_link",
+            "name": "support_button_link",
+            "type": "page_link",
+            "label": "Button link",
+            "wrapper": {
+                "width": "50"
+            }
+        },
+        "field_support_image": {
+            "key": "field_support_image",
+            "name": "support_image",
+            "type": "image",
+            "label": "Support section image",
+            "instructions": "Image shown next to the Compassionate Support text.",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        "field_heavy_tab": {
+            "key": "field_heavy_tab",
+            "name": "",
+            "type": "tab",
+            "label": "When Things Feel Heavy"
+        },
+        "field_heavy_title": {
+            "key": "field_heavy_title",
+            "name": "heavy_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "When Things Feel Heavy"
+        },
+        "field_heavy_text": {
+            "key": "field_heavy_text",
+            "name": "heavy_text",
+            "type": "wysiwyg",
+            "label": "Paragraph text",
+            "instructions": "Rich text: bold, spacing, lists, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_trusted_guide_tab": {
+            "key": "field_trusted_guide_tab",
+            "name": "",
+            "type": "tab",
+            "label": "A Trusted Guide"
+        },
+        "field_trusted_guide_image": {
+            "key": "field_trusted_guide_image",
+            "name": "trusted_guide_image",
+            "type": "image",
+            "label": "Section image",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        "field_trusted_guide_title": {
+            "key": "field_trusted_guide_title",
+            "name": "trusted_guide_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "A Trusted Guide"
+        },
+        "field_trusted_guide_text": {
+            "key": "field_trusted_guide_text",
+            "name": "trusted_guide_text",
+            "type": "wysiwyg",
+            "label": "Paragraph text",
+            "instructions": "Rich text: bold, spacing, lists, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_clear_path_tab": {
+            "key": "field_clear_path_tab",
+            "name": "",
+            "type": "tab",
+            "label": "A Clear Path Forward"
+        },
+        "field_clear_path_title": {
+            "key": "field_clear_path_title",
+            "name": "clear_path_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "A Clear Path Forward"
+        },
+        "field_clear_path_text": {
+            "key": "field_clear_path_text",
+            "name": "clear_path_text",
+            "type": "wysiwyg",
+            "label": "Subheading \/ intro text",
+            "instructions": "Rich text for intro. Bold, spacing, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_clear_path_steps": {
+            "key": "field_clear_path_steps",
+            "name": "clear_path_steps",
+            "type": "repeater",
+            "label": "Steps (numbered items)",
+            "layout": "block",
+            "button_label": "Add step",
+            "sub_fields": {
+                "field_step_title": {
+                    "key": "field_step_title",
+                    "label": "Step title",
+                    "name": "title",
+                    "type": "text"
+                },
+                "field_step_text": {
+                    "key": "field_step_text",
+                    "label": "Step description",
+                    "name": "text",
+                    "type": "wysiwyg",
+                    "instructions": "Rich text: bold, spacing, etc.",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            }
+        },
+        "field_what_we_do_tab": {
+            "key": "field_what_we_do_tab",
+            "name": "",
+            "type": "tab",
+            "label": "What We Do"
+        },
+        "field_what_we_do_title": {
+            "key": "field_what_we_do_title",
+            "name": "what_we_do_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "What We Do"
+        },
+        "field_what_we_do_text": {
+            "key": "field_what_we_do_text",
+            "name": "what_we_do_text",
+            "type": "wysiwyg",
+            "label": "Intro paragraph",
+            "instructions": "Rich text: bold, spacing, lists, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_what_we_do_list": {
+            "key": "field_what_we_do_list",
+            "name": "what_we_do_list",
+            "type": "repeater",
+            "label": "Bullet list items",
+            "layout": "table",
+            "button_label": "Add item",
+            "sub_fields": {
+                "field_what_item_text": {
+                    "key": "field_what_item_text",
+                    "label": "Item text",
+                    "name": "text",
+                    "type": "text"
+                }
+            }
+        },
+        "field_what_we_do_image": {
+            "key": "field_what_we_do_image",
+            "name": "what_we_do_image",
+            "type": "image",
+            "label": "Section image",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        "field_what_we_do_button_text": {
+            "key": "field_what_we_do_button_text",
+            "name": "what_we_do_button_text",
+            "type": "text",
+            "label": "Button text",
+            "default_value": "View Services",
+            "wrapper": {
+                "width": "50"
+            }
+        },
+        "field_what_we_do_button_link": {
+            "key": "field_what_we_do_button_link",
+            "name": "what_we_do_button_link",
+            "type": "page_link",
+            "label": "Button link",
+            "wrapper": {
+                "width": "50"
+            }
+        },
+        "field_trusted_by_tab": {
+            "key": "field_trusted_by_tab",
+            "name": "",
+            "type": "tab",
+            "label": "Trusted by Families"
+        },
+        "field_trusted_by_title": {
+            "key": "field_trusted_by_title",
+            "name": "trusted_by_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "Trusted by Families"
+        },
+        "field_trusted_by_tagline": {
+            "key": "field_trusted_by_tagline",
+            "name": "trusted_by_tagline",
+            "type": "text",
+            "label": "Tagline under heading"
+        },
+        "field_trusted_by_quote": {
+            "key": "field_trusted_by_quote",
+            "name": "trusted_by_quote",
+            "type": "wysiwyg",
+            "label": "Testimonial quote",
+            "instructions": "Rich text: italics, bold, paragraph spacing, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_trusted_by_author": {
+            "key": "field_trusted_by_author",
+            "name": "trusted_by_author",
+            "type": "text",
+            "label": "Author name"
+        },
+        "field_why_choose_tab": {
+            "key": "field_why_choose_tab",
+            "name": "",
+            "type": "tab",
+            "label": "Why Seniors Choose Us"
+        },
+        "field_why_choose_image": {
+            "key": "field_why_choose_image",
+            "name": "why_choose_image",
+            "type": "image",
+            "label": "Section image",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        "field_why_choose_title": {
+            "key": "field_why_choose_title",
+            "name": "why_choose_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "Why Seniors Choose Us"
+        },
+        "field_why_choose_text": {
+            "key": "field_why_choose_text",
+            "name": "why_choose_text",
+            "type": "wysiwyg",
+            "label": "Intro paragraph",
+            "instructions": "Rich text: bold, spacing, lists, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_why_choose_list": {
+            "key": "field_why_choose_list",
+            "name": "why_choose_list",
+            "type": "repeater",
+            "label": "Value propositions",
+            "layout": "block",
+            "button_label": "Add value proposition",
+            "sub_fields": {
+                "field_why_item_title": {
+                    "key": "field_why_item_title",
+                    "label": "Heading",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "e.g. Trustworthiness, Client-First Commitment"
+                },
+                "field_why_item_text": {
+                    "key": "field_why_item_text",
+                    "label": "Paragraph",
+                    "name": "text",
+                    "type": "wysiwyg",
+                    "instructions": "Short description for this value proposition.",
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            }
+        },
+        "field_peace_tab": {
+            "key": "field_peace_tab",
+            "name": "",
+            "type": "tab",
+            "label": "Peace of Mind"
+        },
+        "field_peace_title": {
+            "key": "field_peace_title",
+            "name": "peace_title",
+            "type": "text",
+            "label": "Section heading",
+            "default_value": "Peace of Mind"
+        },
+        "field_peace_text": {
+            "key": "field_peace_text",
+            "name": "peace_text",
+            "type": "wysiwyg",
+            "label": "Paragraph text",
+            "instructions": "Rich text: bold, spacing, etc.",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        "field_peace_button_text": {
+            "key": "field_peace_button_text",
+            "name": "peace_button_text",
+            "type": "text",
+            "label": "Button text",
+            "default_value": "Schedule a Consultation",
+            "wrapper": {
+                "width": "50"
+            }
+        },
+        "field_peace_button_link": {
+            "key": "field_peace_button_link",
+            "name": "peace_button_link",
+            "type": "page_link",
+            "label": "Button link",
+            "wrapper": {
+                "width": "50"
+            }
+        }
+    }
+}

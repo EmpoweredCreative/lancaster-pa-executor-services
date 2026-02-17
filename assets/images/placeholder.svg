@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#e2e8f0"/>
+  <rect x="60" y="60" width="1080" height="780" fill="#f7fafc" stroke="#cbd5e0" stroke-width="4"/>
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="48" fill="#718096">
+    Image Placeholder
+  </text>
+</svg>
