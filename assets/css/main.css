@@ -2301,7 +2301,7 @@ body.mobile-menu-open {
 
 .section--services-list .service-card {
     width: 325px;
-    height: 325px;
+    min-height: 325px;
     max-width: 100%;
     margin-left: auto;
     margin-right: auto;
@@ -2313,7 +2313,6 @@ body.mobile-menu-open {
     box-shadow: var(--shadow-sm);
     transition: transform var(--transition-base), box-shadow var(--transition-base);
     box-sizing: border-box;
-    overflow-y: auto;
     display: flex;
     align-items: center;
     justify-content: center;
